@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Встановлення домофона і відеодомофона в Кропивницькому | NetVision</title>
+<meta name="description" content="Встановлення відеодомофонів у приватному будинку, квартирі й офісі в Кропивницькому та області: виклична панель на хвіртку, монітор, електрозамок, відповідь з телефону.">
+<meta name="author" content="NetVision">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://netvision.kr.ua/domofony.html">
+
+<!-- Open Graph (для Facebook, Telegram) -->
+<meta property="og:title" content="Встановлення домофона і відеодомофона в Кропивницькому | NetVision">
+<meta property="og:description" content="Встановлення відеодомофонів у приватному будинку, квартирі й офісі в Кропивницькому та області: виклична панель на хвіртку, монітор, електрозамок, відповідь з телефону.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://netvision.kr.ua/domofony.html">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:image" content="https://netvision.kr.ua/images/logo.webp">
+
+<!-- Geo теги для локального пошуку -->
+<meta name="geo.region" content="UA-35">
+<meta name="geo.placename" content="Кропивницький">
+<meta name="geo.position" content="48.5079;32.2623">
+<meta name="ICBM" content="48.5079, 32.2623">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #060d18;
+  --bg2: #0a1628;
+  --bg3: #0d1f35;
+  --blue: #3a8ad4;
+  --blue-l: #5ba8ef;
+  --blue-d: #1a4a7a;
+  --orange: #f0820a;
+  --white: #eef4ff;
+  --muted: #6b8faf;
+  --border: rgba(58,138,212,0.15);
+  --border2: rgba(58,138,212,0.08);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  overflow-x: hidden;
+}
+body::before {
+  content:'';
+  position:fixed; inset:0;
+  background-image:
+    linear-gradient(rgba(58,138,212,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(58,138,212,0.03) 1px, transparent 1px);
+  background-size: 44px 44px;
+  pointer-events:none; z-index:0;
+}
+.glow {
+  position:fixed; width:800px; height:500px; border-radius:50%;
+  background: radial-gradient(circle, rgba(58,138,212,0.07) 0%, transparent 70%);
+  top:-200px; left:50%; transform:translateX(-50%);
+  pointer-events:none; z-index:0;
+}
+
+/* WRAP */
+.wrap { position:relative; z-index:1; max-width:720px; margin:0 auto; padding:0 20px; }
+
+/* HERO */
+.hero { text-align:center; padding:48px 0 32px; }
+.hero-logo {
+  width:min(90%, 500px); height:auto;
+  border-radius:16px;
+  margin-bottom:24px;
+  filter: drop-shadow(0 0 30px rgba(58,138,212,0.3));
+  animation: fadeDown 0.8s ease both;
+}
+.hero-sub {
+  font-size:13px; letter-spacing:3px; text-transform:uppercase;
+  color:var(--muted); margin-bottom:32px;
+  animation: fadeDown 0.8s ease 0.1s both;
+}
+
+/* CTA BUTTONS */
+.cta-row {
+  display:flex; gap:10px; justify-content:center; flex-wrap:wrap;
+  margin-bottom:40px;
+  animation: fadeUp 0.8s ease 0.2s both;
+}
+.cta-btn {
+  display:flex; align-items:center; gap:8px;
+  padding:13px 22px; border-radius:50px;
+  font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500;
+  text-decoration:none; transition:transform 0.2s, box-shadow 0.2s;
+  border:1px solid transparent;
+}
+.cta-btn:hover { transform:translateY(-2px); box-shadow:0 8px 24px rgba(0,0,0,0.4); }
+.cta-tg {
+  background: linear-gradient(135deg, #1a4a7a, #0d2a45);
+  color: var(--blue-l); border-color: rgba(91,168,239,0.3);
+}
+.cta-ph {
+  background: linear-gradient(135deg, #0d2535, #060d18);
+  color: var(--white); border-color: var(--border);
+}
+.cta-olx {
+  background: linear-gradient(135deg, #1a1a35, #0d0d20);
+  color: #a0a8d0; border-color: rgba(100,100,200,0.25);
+}
+
+/* SECTION */
+section { margin-bottom:52px; animation: fadeUp 0.7s ease both; }
+.sec-label {
+  font-size:11px; letter-spacing:3px; text-transform:uppercase;
+  color:var(--blue); margin-bottom:8px; display:flex; align-items:center; gap:8px;
+}
+.sec-label::after {
+  content:''; flex:1; height:1px;
+  background:linear-gradient(90deg, var(--blue-d), transparent);
+}
+.sec-title {
+  font-family:'Syne',sans-serif; font-size:clamp(22px,5vw,30px);
+  font-weight:700; margin-bottom:16px; line-height:1.2;
+}
+.sec-title span { color:var(--blue); }
+
+/* FEATURE GRID */
+.feat-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.feat {
+  background:var(--bg3); border:1px solid var(--border2);
+  border-radius:12px; padding:16px;
+  transition:border-color 0.2s, transform 0.2s;
+}
+.feat:hover { border-color:rgba(58,138,212,0.35); transform:translateY(-2px); }
+.feat-icon { font-size:20px; margin-bottom:8px; }
+.feat-name { font-weight:500; font-size:14px; margin-bottom:4px; }
+.feat-desc { font-size:12.5px; color:var(--muted); line-height:1.5; }
+
+/* HIGHLIGHT BOX */
+.highlight {
+  background: linear-gradient(135deg, rgba(26,74,122,0.25), rgba(13,27,46,0.8));
+  border:1px solid rgba(58,138,212,0.25);
+  border-radius:16px; padding:24px;
+  margin:20px 0;
+}
+.highlight p { font-size:14px; color:#a0c4e8; line-height:1.7; }
+.highlight strong { color:var(--white); font-weight:500; }
+
+/* IMAGE CARD */
+.img-card {
+  border-radius:14px; overflow:hidden;
+  border:1px solid var(--border);
+  margin:20px 0;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+}
+.img-card img { width:100%; height:auto; display:block; }
+.img-card-cap {
+  background:var(--bg3); padding:12px 16px;
+  font-size:12px; color:var(--muted);
+  border-top:1px solid var(--border2);
+  font-style:italic;
+}
+
+/* VLAN EXPLAINER */
+.vlan-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; margin:16px 0; }
+.vlan-box {
+  border-radius:10px; padding:14px; text-align:center;
+  border:1px solid;
+}
+.vlan-box.blue { background:rgba(58,138,212,0.1); border-color:rgba(58,138,212,0.3); }
+.vlan-box.orange { background:rgba(240,130,10,0.1); border-color:rgba(240,130,10,0.3); }
+.vlan-box.purple { background:rgba(140,80,220,0.1); border-color:rgba(140,80,220,0.3); }
+.vlan-box-icon { font-size:22px; margin-bottom:6px; }
+.vlan-box-name { font-size:13px; font-weight:600; margin-bottom:4px; }
+.vlan-box.blue .vlan-box-name { color:#5ba8ef; }
+.vlan-box.orange .vlan-box-name { color:#f0a050; }
+.vlan-box.purple .vlan-box-name { color:#b080e0; }
+.vlan-box-desc { font-size:11px; color:var(--muted); line-height:1.4; }
+
+/* SERVICES LIST */
+.svc-list { list-style:none; display:flex; flex-direction:column; gap:8px; }
+.svc-list li {
+  display:flex; align-items:flex-start; gap:10px;
+  background:var(--bg3); border:1px solid var(--border2);
+  border-radius:10px; padding:12px 16px;
+  font-size:13.5px; color:#c0d8f0;
+}
+.svc-list li .ic { font-size:16px; flex-shrink:0; margin-top:1px; }
+.svc-list .badge {
+  font-size:10px; background:rgba(58,138,212,0.2);
+  color:var(--blue-l); border-radius:4px;
+  padding:1px 6px; margin-left:auto; flex-shrink:0; align-self:center;
+  white-space:nowrap;
+}
+
+/* CONTACTS */
+.contact-card {
+  background: linear-gradient(135deg, var(--bg3), var(--bg2));
+  border:1px solid var(--border);
+  border-radius:16px; padding:28px;
+  text-align:center;
+}
+.contact-card h3 {
+  font-family:'Syne',sans-serif; font-size:20px; font-weight:700;
+  margin-bottom:8px;
+}
+.contact-card p { font-size:13.5px; color:var(--muted); margin-bottom:20px; }
+.contact-btns { display:flex; flex-direction:column; gap:10px; }
+.cbtn {
+  display:flex; align-items:center; gap:14px;
+  padding:15px 20px; border-radius:12px;
+  text-decoration:none; font-size:14px; font-weight:500;
+  border:1px solid var(--border);
+  background:rgba(13,27,46,0.8);
+  transition:transform 0.2s, border-color 0.2s;
+}
+.cbtn:hover { transform:translateY(-2px); border-color:rgba(58,138,212,0.4); }
+.cbtn-icon { width:38px;height:38px; border-radius:9px; display:flex;align-items:center;justify-content:center; font-size:18px; background:rgba(58,138,212,0.12); flex-shrink:0; }
+.cbtn-text { flex:1; text-align:left; }
+.cbtn-text small { display:block; font-size:11px; color:var(--muted); font-weight:300; margin-top:2px; }
+.cbtn-arr { color:var(--muted); font-size:20px; }
+.cbtn.tg { border-color:rgba(91,168,239,0.2); color:var(--blue-l); }
+.cbtn.tg .cbtn-icon { background:rgba(91,168,239,0.12); }
+
+/* QR */
+.qr-row {
+  display:flex; gap:20px; justify-content:center;
+  flex-wrap:wrap; margin-top:24px;
+}
+.qr-item { text-align:center; }
+.qr-item p { font-size:11px; color:var(--muted); margin-top:6px; letter-spacing:1px; text-transform:uppercase; }
+
+/* DIVIDER */
+.divider {
+  height:1px; margin:8px 0 40px;
+  background:linear-gradient(90deg,transparent,var(--blue-d),transparent);
+}
+
+/* BADGES ROW */
+.badges { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+.badge-item {
+  font-size:11.5px; padding:5px 12px; border-radius:20px;
+  background:rgba(58,138,212,0.1); color:var(--blue-l);
+  border:1px solid rgba(58,138,212,0.2);
+}
+
+/* FOOTER */
+footer {
+  text-align:center; padding:24px 0 40px;
+  font-size:12px; color:rgba(107,143,175,0.35);
+}
+
+
+/* SEO additions */
+.hero-h1 {
+  font-family:'Syne',sans-serif; font-size:clamp(22px,5.5vw,32px);
+  font-weight:700; line-height:1.25; margin:0 auto 12px; max-width:620px;
+}
+.hero-h1 span { color:var(--blue); }
+.hero-lead { font-size:14.5px; color:#a0c4e8; line-height:1.6; max-width:560px; margin:0 auto 20px; }
+.price-table { width:100%; border-collapse:collapse; font-size:14px; }
+.price-table td { padding:11px 14px; border-bottom:1px solid var(--border2); }
+.price-table td:last-child { text-align:right; white-space:nowrap; color:var(--blue-l); font-weight:500; }
+.price-note { font-size:12.5px; color:var(--muted); margin-top:10px; line-height:1.6; }
+.faq-item { background:var(--bg2); border:1px solid var(--border); border-radius:12px; padding:14px 16px; margin-bottom:8px; }
+.faq-item h3 { font-size:14.5px; font-weight:500; margin-bottom:6px; }
+.faq-item p { font-size:13.5px; color:var(--muted); line-height:1.6; }
+.area-text { font-size:14px; color:#a0c4e8; line-height:1.7; margin-top:14px; }
+
+
+/* pages nav */
+.topnav { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:18px 0 0; font-size:13.5px; }
+.topnav a { color:var(--blue-l); text-decoration:none; }
+.topnav img { width:120px; height:auto; display:block; }
+a.feat { display:block; text-decoration:none; color:inherit; }
+a.feat .feat-name { color:var(--white); }
+a.feat .more { font-size:12.5px; color:var(--blue-l); margin-top:8px; display:inline-block; }
+.steps { list-style:none; counter-reset:st; display:flex; flex-direction:column; gap:8px; }
+.steps li { counter-increment:st; background:var(--bg2); border:1px solid var(--border); border-radius:12px; padding:12px 14px 12px 48px; position:relative; font-size:14px; color:#a0c4e8; line-height:1.6; }
+.steps li::before { content:counter(st); position:absolute; left:14px; top:11px; width:24px; height:24px; border-radius:50%; background:var(--blue-d); color:var(--white); font-size:13px; display:flex; align-items:center; justify-content:center; }
+.links-row { display:flex; flex-wrap:wrap; gap:8px; }
+.links-row a { padding:9px 14px; border:1px solid var(--border); border-radius:50px; color:var(--blue-l); text-decoration:none; font-size:13.5px; }
+
+/* ANIMATIONS */
+@keyframes fadeDown {
+  from{opacity:0;transform:translateY(-16px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes fadeUp {
+  from{opacity:0;transform:translateY(16px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* MOBILE */
+@media(max-width:520px){
+  .feat-grid { grid-template-columns:1fr; }
+  .vlan-grid { grid-template-columns:1fr; }
+  .cta-row { flex-direction:column; align-items:center; }
+}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<div class="wrap">
+
+<nav class="topnav">
+  <a href="index.html"><img src="images/logo.webp" alt="NetVision" width="1000" height="667"></a>
+  <a href="index.html">← Усі послуги</a>
+</nav>
+
+<div class="hero" style="padding-top:28px">
+  <h1 class="hero-h1">Встановлення <span>домофонів</span> і відеодомофонів</h1>
+  <p class="hero-lead">Ставимо відеодомофон на хвіртку, ворота чи вхідні двері. Бачите, хто прийшов, розмовляєте і відчиняєте замок з монітора, а за потреби і з телефону. Можемо поєднати домофон з камерами в одну систему.</p>
+  <div class="cta-row">
+    <a href="https://t.me/netvision_kr_ua" class="cta-btn cta-tg">✈️ Написати в Telegram</a>
+    <a href="tel:+380732980079" class="cta-btn cta-ph">📞 +38 (073) 298-00-79</a>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<section>
+  <h2 class="sec-title">Що <span>робимо</span></h2>
+  <ul class="svc-list">
+    <li><span class="ic">🏠</span> Відеодомофони для приватного будинку, квартири, офісу чи готелю</li>
+    <li><span class="ic">🚪</span> Виклична панель на хвіртку або двері, монітор у будинку</li>
+    <li><span class="ic">🔑</span> Підключення електрозамка, щоб відчиняти хвіртку кнопкою</li>
+    <li><span class="ic">📱</span> Відповідь на виклик і перегляд панелі з телефону, якщо модель це підтримує</li>
+    <li><span class="ic">📷</span> Поєднання з камерами відеоспостереження в одній мережі</li>
+    <li><span class="ic">🔌</span> Прокладка кабелю від хвіртки до будинку</li>
+  </ul>
+</section>
+<section>
+  <h2 class="sec-title">Як це <span>відбувається</span></h2>
+  <ol class="steps">
+    <li>Безкоштовна консультація в Telegram або телефоном.</li>
+    <li>Огляд: де стоятиме панель, монітор і як пройде кабель.</li>
+    <li>Підбір домофона під ваш бюджет і кошторис.</li>
+    <li>Монтаж, підключення замка і налаштування.</li>
+  </ol>
+</section>
+<section>
+  <h2 class="sec-title">Будуєтесь <span>зараз?</span></h2>
+  <div class="highlight"><p>Кабель до хвіртки найпростіше закласти до благоустрою двору. <a href="proektuvannya.html" style="color:var(--blue-l)">Про проєктування на етапі будівництва</a></p></div>
+</section>
+
+<section>
+  <h2 class="sec-title">Інші <span>послуги</span></h2>
+  <div class="links-row"><a href="kamery-dlya-budynku.html">Камери для будинку і квартири</a><a href="kamery-dlya-biznesu.html">Камери для магазину, складу, офісу</a><a href="wifi-mikrotik.html">Wi-Fi і MikroTik</a><a href="velyki-obyekty.html">Великі об'єкти по області</a><a href="proektuvannya.html">Проєктування і креслення</a><a href="index.html">Головна</a></div>
+</section>
+
+<!-- CONTACTS -->
+<section style="animation-delay:0.5s">
+  <div class="contact-card">
+    <h2 class="sec-title" style="font-size:20px;margin-bottom:8px">Зв'яжіться з нами</h2>
+    <p>Пишіть або телефонуйте — підберу рішення під ваш об'єкт</p>
+    <div class="contact-btns">
+      <a href="https://t.me/netvision_kr_ua" class="cbtn tg">
+        <div class="cbtn-icon">✈️</div>
+        <div class="cbtn-text">@netvision_kr_ua<small>Telegram — відповідаю швидко</small></div>
+        <div class="cbtn-arr">›</div>
+      </a>
+      <a href="tel:+380732980079" class="cbtn">
+        <div class="cbtn-icon">📞</div>
+        <div class="cbtn-text">+38 (073) 298-00-79<small>Телефон / Viber</small></div>
+        <div class="cbtn-arr">›</div>
+      </a>
+      <a href="https://www.olx.ua/d/uk/obyavlenie/nalashtuvannya-merezh-ta-kameri-vdeosposterezhennya-kropivnitskiy-ta-ob-ID109Mv0.html" class="cbtn" target="_blank">
+        <div class="cbtn-icon">🛒</div>
+        <div class="cbtn-text">Оголошення на OLX<small>Відгуки клієнтів</small></div>
+        <div class="cbtn-arr">›</div>
+      </a>
+      <!-- GOOGLE MAPS: встав посилання на свій профіль (Google Business > Поділитися) замість ПОСИЛАННЯ_НА_ПРОФІЛЬ і прибери позначки коментаря навколо цього блоку
+      <a href="ПОСИЛАННЯ_НА_ПРОФІЛЬ" class="cbtn" target="_blank" rel="noopener">
+        <div class="cbtn-icon">📍</div>
+        <div class="cbtn-text">NetVision на Google Maps<small>Відгуки та маршрут</small></div>
+        <div class="cbtn-arr">›</div>
+      </a>
+      -->
+    </div>
+
+    <!-- QR CODES -->
+    <div class="qr-row">
+      <div class="qr-item">
+        <div id="qr-tg"></div>
+        <p>Telegram</p>
+      </div>
+      <div class="qr-item">
+        <div id="qr-ph"></div>
+        <p>Телефон</p>
+      </div>
+      <div class="qr-item">
+        <div id="qr-olx"></div>
+        <p>OLX</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 NetVision · Кропивницький та Кіровоградська область · Відеоспостереження та мережі</footer>
+
+</div>
+
+<script>
+(function(){
+  var s = document.createElement('script');
+  s.src = 'https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';
+  s.onload = function(){
+    var items = [
+      {id:'qr-tg',  text:'https://t.me/netvision_kr_ua'},
+      {id:'qr-ph',  text:'tel:+380732980079'},
+      {id:'qr-olx', text:'https://www.olx.ua/d/uk/obyavlenie/nalashtuvannya-merezh-ta-kameri-vdeosposterezhennya-kropivnitskiy-ta-ob-ID109Mv0.html'},
+    ];
+    items.forEach(function(item){
+      new QRCode(document.getElementById(item.id), {
+        text: item.text, width:90, height:90,
+        colorDark:'#0a1628', colorLight:'#ffffff',
+        correctLevel: QRCode.CorrectLevel.M
+      });
+      setTimeout(function(){
+        var el = document.getElementById(item.id);
+        var img = el && el.querySelector('img');
+        if(img) img.style.borderRadius = '6px';
+      }, 300);
+    });
+  };
+  document.head.appendChild(s);
+})();
+</script>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Встановлення домофонів і відеодомофонів",
+    "serviceType": "Домофони і відеодомофони",
+    "description": "Встановлення відеодомофонів у приватному будинку, квартирі й офісі в Кропивницькому та області: виклична панель на хвіртку, монітор, електрозамок, відповідь з телефону.",
+    "url": "https://netvision.kr.ua/domofony.html",
+    "areaServed": [
+      "Кропивницький",
+      "Кіровоградська область"
+    ],
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "NetVision",
+      "url": "https://netvision.kr.ua/",
+      "telephone": "+380732980079"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "NetVision",
+        "item": "https://netvision.kr.ua/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Домофони і відеодомофони",
+        "item": "https://netvision.kr.ua/domofony.html"
+      }
+    ]
+  }
+]
+</script>
+</body>
+</html>
